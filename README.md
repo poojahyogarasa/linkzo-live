@@ -263,5 +263,3 @@ https://github.com/poojahyogarasa/linkzo-live
 This project was developed for educational and research purposes.
 
 ---
-
-## ⭐ If you found this project useful, consider giving it a star.
