@@ -202,26 +202,6 @@ METERED_CREDENTIAL2=your_backup_credential
 
 ---
 
-# 📸 Screenshots
-
-## Join Meeting Page
-
-![Join Page](screenshots/join-page.png)
-
-## Meeting Room
-
-![Meeting Room](screenshots/meeting-room.png)
-
-## Chat System
-
-![Chat System](screenshots/chat-panel.png)
-
-## Screen Sharing
-
-![Screen Sharing](screenshots/screen-sharing.png)
-
----
-
 # 🧪 Testing Results
 
 | Feature | Status |
